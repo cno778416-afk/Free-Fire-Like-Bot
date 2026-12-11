@@ -60,16 +60,7 @@ def reset_limits():
 # === UTILS (unchanged logic) ===
 
 def is_user_in_channel(user_id):
-    try:
-        for channel in REQUIRED_CHANNELS:
-            member = bot.get_chat_member(channel, user_id)
-            if member.status not in ['member', 'administrator', 'creator']:
-                return False
-        return True
-    except Exception as e:
-        logger.error(f"Join check failed: {e}")
-        return False
-
+return True
 
 def call_api(region, uid):
     url = f"https://your-free-fire-like-api-domain/like?uid={uid}&server_name={region}"
