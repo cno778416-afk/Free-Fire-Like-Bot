@@ -60,6 +60,7 @@ def reset_limits():
 # === UTILS (unchanged logic) ===
 
 def is_user_in_channel(user_id):
+    
 return True
 
 def call_api(region, uid):
