@@ -61,7 +61,7 @@ def reset_limits():
 
 def is_user_in_channel(user_id):
     
-return True
+    return True
 
 def call_api(region, uid):
     url = f"https://your-free-fire-like-api-domain/like?uid={uid}&server_name={region}"
